@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "834920192185",
+    "project_id": "refinelife-2ef40",
+    "storage_bucket": "refinelife-2ef40.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:834920192185:android:9dc0b41393e0c5e587a368",
+        "android_client_info": {
+          "package_name": "com.example.refinelife_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4H3o2ITP0sGY1EQReNnfZiADXecvJifQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
