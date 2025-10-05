@@ -45,6 +45,6 @@ app.*.map.json
 /android/app/release
 
 # Firebase and private keys
-serviceAccountKey.json
+backend/serviceAccountKey.json
 backend/serviceAccountKey.json
 *.json
